@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "brand": "qhtig",
+  "kind": "desktop",
+  "version": "v5.24.0",
+  "releaseDate": "2026-11-30T12:36:14Z",
+  "platforms": {
+    "windows": {
+      "x64": {
+        "exe": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/windows/x64/221/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.24.0-x64-221-setup.exe",
+        "exe-28": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/windows/x64/28/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.24.0-x64-28-setup.exe",
+        "exe-29": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/windows/x64/29/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.24.0-x64-29-setup.exe",
+        "exe-30": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/windows/x64/30/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.24.0-x64-30-setup.exe"
+      }
+    },
+    "kylin": {
+      "arm64": {
+        "flatpak": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/221/qhtig-5.24.0-arm64-221.flatpak",
+        "tar": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/221/qhtig-5.24.0-arm64-221.tar",
+        "flatpak-28": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/28/qhtig-5.24.0-arm64-28.flatpak",
+        "tar-28": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/28/qhtig-5.24.0-arm64-28.tar",
+        "flatpak-29": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/29/qhtig-5.24.0-arm64-29.flatpak",
+        "tar-29": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/29/qhtig-5.24.0-arm64-29.tar",
+        "flatpak-30": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/30/qhtig-5.24.0-arm64-30.flatpak",
+        "tar-30": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.24.0/kylin/arm64/30/qhtig-5.24.0-arm64-30.tar"
+      }
+    }
+  },
+  "targetVersions": {
+    "windows/x64": "v5.24.0",
+    "kylin/arm64": "v5.24.0"
+  },
+  "targetDates": {
+    "windows/x64": "2026-11-29T14:26:17Z",
+    "kylin/arm64": "2026-11-30T12:36:14Z"
+  }
+}

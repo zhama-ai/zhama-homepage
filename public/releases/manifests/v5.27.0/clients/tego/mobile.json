@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "brand": "tego",
+  "kind": "mobile",
+  "version": "v5.27.0",
+  "releaseDate": "2026-12-02T04:01:38Z",
+  "platforms": {
+    "android": {
+      "downloads": {
+        "apk": "https://cdn.zhama.com.cn/releases/tego/mobile/v5.27.0/android/tego-5.27.0-release.apk"
+      }
+    },
+    "ios": {
+      "downloads": {
+        "testflight": "https://testflight.apple.com/join/JF7CaFqa"
+      }
+    }
+  },
+  "targetVersions": {
+    "android": "v5.27.0",
+    "ios": "v5.27.0"
+  },
+  "targetDates": {
+    "android": "2026-11-30T16:09:14Z",
+    "ios": "2026-12-02T04:01:38Z"
+  }
+}

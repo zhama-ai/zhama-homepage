@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "product": "avatar",
+  "kind": "compose",
+  "arch": "amd64",
+  "version": "v5.27.0",
+  "releaseDate": "2026-11-30T16:49:40.000Z",
+  "url": "https://cdn.zhama.com.cn/tego-os/v5.27.0/tego-avatar-compose-v5.27.0-amd64.tar",
+  "checksumUrl": "https://cdn.zhama.com.cn/tego-os/v5.27.0/tego-avatar-compose-v5.27.0-amd64.tar.sha256",
+  "sha256": "fad3bab11cdba06d8bf6c401d105681f3132936ebf8649243718d0765b17a95e",
+  "size": 4301783040
+}

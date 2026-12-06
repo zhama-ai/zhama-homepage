@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "brand": "qhtig",
+  "kind": "desktop",
+  "version": "v5.28.1",
+  "releaseDate": "2026-12-05T15:16:06Z",
+  "platforms": {
+    "windows": {
+      "x64": {
+        "exe": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.28.1/windows/x64/221/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.28.1-x64-221-setup.exe",
+        "exe-28": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.28.1/windows/x64/28/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.28.1-x64-28-setup.exe",
+        "exe-29": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.28.1/windows/x64/29/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.28.1-x64-29-setup.exe",
+        "exe-30": "https://cdn.zhama.com.cn/releases/qhtig/desktop/v5.28.1/windows/x64/30/%E5%89%8D%E6%B5%B7%E6%95%B0%E5%AD%97%E5%91%98%E5%B7%A5-5.28.1-x64-30-setup.exe"
+      }
+    }
+  },
+  "targetVersions": {
+    "windows/x64": "v5.28.1"
+  },
+  "targetDates": {
+    "windows/x64": "2026-12-05T15:16:06Z"
+  }
+}
