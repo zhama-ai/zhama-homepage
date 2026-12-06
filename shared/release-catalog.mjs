@@ -62,9 +62,12 @@ export function validCatalog(value, kind, brand = 'tego') {
   if (value.brand !== brand || value.kind !== kind || typeof value.version !== 'string'
     || typeof value.releaseDate !== 'string' || !Number.isFinite(Date.parse(value.releaseDate))
     || !isRecord(value.platforms) || !Object.keys(value.platforms).length) return false;
+  // A desktop target can ship several installers that differ only in the server
+  // they open first: the default keeps the plain format, the others are `<format>-<package id>`.
+  const base = format => kind === 'desktop' ? format.replace(/-[A-Za-z0-9]+$/, '') : format;
   const validFormats = (node, formats) => isRecord(node) && Object.keys(node).length > 0
     && Object.entries(node).every(([format, address]) => {
-      if (!formats.includes(format) || typeof address !== 'string') return false;
+      if (!formats.includes(base(format)) || typeof address !== 'string') return false;
       try { return new URL(address).protocol === 'https:'; } catch { return false; }
     });
   return Object.entries(value.platforms).every(([platform, targets]) => {

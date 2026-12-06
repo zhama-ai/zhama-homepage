@@ -280,6 +280,26 @@ test('version queries reject invalid paths and Studio builds use their own paths
   assert.ok(buildStudioMatrix(desktop).rows.every(row => row.links.length === 0));
 });
 
+test('a desktop target lists its per-server installers beside the default one', () => {
+  const file = 'v5.24.0/clients/qhtig/desktop.json';
+  const packages = {
+    exe: url('qhtig', 'windows/x64', '221/setup-221.exe', 'v5.24.0'),
+    'exe-28': url('qhtig', 'windows/x64', '28/setup-28.exe', 'v5.24.0'),
+  };
+  const catalog = { brand: 'qhtig', kind: 'desktop', version: 'v5.24.0', releaseDate: '2026-11-30T12:36:14Z',
+    targetVersions: { 'windows/x64': 'v5.24.0' }, platforms: { windows: { x64: packages } } };
+  assert.doesNotThrow(() => validateClientCatalog(catalog, file));
+  const links = currentBuildLinks({ id: 'qhtig', desktop: catalog }, BUILD_ROWS[2], 'v5.24.0');
+  assert.deepEqual(links.map(link => link.format), ['exe', 'exe-28']);
+  for (const format of ['pkg-28', 'exe-', 'exe-28-29', 'exe_28']) {
+    const invalid = { ...catalog, platforms: { windows: { x64: { [format]: packages.exe } } } };
+    assert.throws(() => validateClientCatalog(invalid, file), /Invalid catalog/);
+  }
+  const mobile = { brand: 'tego', kind: 'mobile', version: 'v5.24.0', releaseDate: catalog.releaseDate,
+    platforms: { android: { downloads: { 'apk-28': 'https://cdn.zhama.com.cn/releases/tego/mobile/v5.24.0/android/tego.apk' } } } };
+  assert.equal(validCatalog(mobile, 'mobile'), false);
+});
+
 test('server records reject another version, legacy name, wrong checksum path and invalid checksum', () => {
   const archive = 'https://cdn.zhama.com.cn/tego-os/v4.34.0/tego-avatar-compose-v4.34.0-amd64.tar';
   const record = { schemaVersion: 1, product: 'avatar', kind: 'compose', arch: 'amd64', version: 'v4.34.0',
