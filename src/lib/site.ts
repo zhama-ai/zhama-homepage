@@ -9,8 +9,8 @@ export const site = {
   docs: 'https://docs.zhama.com.cn/',
   iosAppStore: {
     url: 'https://apps.apple.com/cn/app/id6744411300',
-    version: 'v5.15.0',
-    releasedAt: '2026-11-14T20:35:08Z',
+    version: 'v5.25.0',
+    releasedAt: '2026-11-29T07:04:16Z',
   },
   email: 'business@zhama.com',
 };
