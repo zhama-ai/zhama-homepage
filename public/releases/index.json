@@ -1,8 +1,9 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-06T07:56:59.665Z",
-  "defaultVersion": "v5.29.0",
+  "updatedAt": "2026-12-10T07:36:16.404Z",
+  "defaultVersion": "v5.30.0",
   "versions": [
+    "v5.30.0",
     "v5.29.0",
     "v5.28.1",
     "v5.28.0",
@@ -2410,6 +2411,15 @@
       "size": 456
     },
     {
+      "path": "/releases/manifests/v5.29.0/clients/qhtig/desktop.json",
+      "version": "v5.29.0",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 1003
+    },
+    {
       "path": "/releases/manifests/v5.29.0/clients/tego/desktop.json",
       "version": "v5.29.0",
       "type": "client",
@@ -2471,6 +2481,51 @@
       "package": "compose",
       "arch": "arm64",
       "size": 451
+    },
+    {
+      "path": "/releases/manifests/v5.30.0/clients/tego/desktop.json",
+      "version": "v5.30.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "desktop",
+      "arch": null,
+      "size": 1879
+    },
+    {
+      "path": "/releases/manifests/v5.30.0/clients/tego/mobile.json",
+      "version": "v5.30.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "mobile",
+      "arch": null,
+      "size": 593
+    },
+    {
+      "path": "/releases/manifests/v5.30.0/clients/tego/studio.json",
+      "version": "v5.30.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "studio",
+      "arch": null,
+      "size": 1818
+    },
+    {
+      "path": "/releases/manifests/v5.30.0/server/avatar/compose/amd64.json",
+      "version": "v5.30.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.30.0/server/avatar/compose/arm64.json",
+      "version": "v5.30.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
     },
     {
       "path": "/releases/manifests/v5.5.0/clients/qhtig/desktop.json",
