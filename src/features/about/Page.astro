@@ -16,35 +16,67 @@ const copy = aboutContent[locale];
     <div class="container about-hero-content">
       <div class="about-hero-copy">
         <h1 id="about-title">{copy.title}</h1>
-        <p class="about-hero-vision">{locale === 'zh' ? <><span>{copy.vision[0]}</span><span>{copy.vision[1]}{copy.vision[2]}</span></> : copy.vision.join(' ')}</p>
+        <p class="about-hero-vision">{copy.headline}</p>
       </div>
     </div>
   </section>
 
-  <section class="about-story" aria-labelledby="about-company-title">
-    <div class="container">
+  <div class="container about-body">
+    <section class="about-section" aria-labelledby="about-company-title">
+      <h2 id="about-company-title">{copy.introductionTitle}</h2>
       <div class="about-introduction">
-        <h2 id="about-company-title"><Icon name="buildings" size={24}/>{copy.introductionTitle}</h2>
         {copy.introduction.map(paragraph => <p>{paragraph}</p>)}
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="about-beliefs" aria-labelledby="about-vision-title">
-    <div class="container about-beliefs-layout">
-      <div class="about-vision">
-        <h2 id="about-vision-title"><Icon name="compass" size={24}/>{copy.visionTitle}</h2>
-        <p>{copy.vision.join(locale === 'zh' ? '' : ' ')}</p>
-      </div>
-      <div class="about-values" aria-labelledby="about-values-title">
-        <h2 id="about-values-title"><Icon name="layers" size={24}/>{copy.valuesTitle}</h2>
-        <div class="about-values-grid">
-          {copy.values.map(value => <article class="about-value">
-            <h3><Icon name={value.icon} size={21}/>{value.title}</h3>
-            <p class="about-value-lead">{value.lead}</p>
-          </article>)}
-        </div>
-      </div>
+    <div class="about-purpose">
+      <section aria-labelledby="about-mission-title">
+        <h2 id="about-mission-title">{copy.missionTitle}</h2>
+        <p>{copy.mission}</p>
+      </section>
+      <section aria-labelledby="about-vision-title">
+        <h2 id="about-vision-title">{copy.visionTitle}</h2>
+        <p>{copy.vision}</p>
+      </section>
     </div>
-  </section>
+  </div>
+
+  <div class="about-lower">
+    <section class="about-values" aria-labelledby="about-values-title">
+      <div class="container about-values-layout">
+        <div class="about-values-copy">
+          <h2 id="about-values-title">{copy.valuesTitle}</h2>
+          <ul role="list">
+            {copy.values.map(value => <li>
+              <h3>{value.title}</h3>
+              <p class="about-value-lead">{value.lead}</p>
+              <p>{value.body}</p>
+            </li>)}
+          </ul>
+        </div>
+        <img
+          class="about-values-visual"
+          src="/images/closing/office-skyline_V1.0.webp"
+          alt=""
+          width="2172"
+          height="724"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </section>
+
+    <section class="about-strengths" aria-labelledby="about-strengths-title">
+      <div class="container about-strengths-layout">
+        <h2 id="about-strengths-title">{copy.strengthsTitle}</h2>
+        <ul class="about-strengths-grid" role="list">
+          {copy.strengths.map(item => <li class="about-strengths-card">
+            <Icon name={item.icon} size={34} class="about-strengths-icon" />
+            <h3>{item.title}</h3>
+            <p>{item.body}</p>
+          </li>)}
+        </ul>
+      </div>
+    </section>
+  </div>
 </div>
