@@ -1,8 +1,9 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-12T04:00:08.696Z",
-  "defaultVersion": "v5.32.0",
+  "updatedAt": "2026-12-13T06:57:42.774Z",
+  "defaultVersion": "v5.32.1",
   "versions": [
+    "v5.32.1",
     "v5.32.0",
     "v5.31.0",
     "v5.30.0",
@@ -2575,6 +2576,15 @@
       "size": 456
     },
     {
+      "path": "/releases/manifests/v5.32.0/clients/qhtig/desktop.json",
+      "version": "v5.32.0",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 1003
+    },
+    {
       "path": "/releases/manifests/v5.32.0/clients/tego/desktop.json",
       "version": "v5.32.0",
       "type": "client",
@@ -2613,6 +2623,51 @@
     {
       "path": "/releases/manifests/v5.32.0/server/avatar/compose/arm64.json",
       "version": "v5.32.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.32.1/clients/tego/desktop.json",
+      "version": "v5.32.1",
+      "type": "client",
+      "brand": "tego",
+      "product": "desktop",
+      "arch": null,
+      "size": 1879
+    },
+    {
+      "path": "/releases/manifests/v5.32.1/clients/tego/mobile.json",
+      "version": "v5.32.1",
+      "type": "client",
+      "brand": "tego",
+      "product": "mobile",
+      "arch": null,
+      "size": 593
+    },
+    {
+      "path": "/releases/manifests/v5.32.1/clients/tego/studio.json",
+      "version": "v5.32.1",
+      "type": "client",
+      "brand": "tego",
+      "product": "studio",
+      "arch": null,
+      "size": 1818
+    },
+    {
+      "path": "/releases/manifests/v5.32.1/server/avatar/compose/amd64.json",
+      "version": "v5.32.1",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.32.1/server/avatar/compose/arm64.json",
+      "version": "v5.32.1",
       "type": "server",
       "product": "avatar",
       "package": "compose",

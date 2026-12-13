@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "brand": "tego",
+  "kind": "desktop",
+  "version": "v5.32.1",
+  "releaseDate": "2026-12-13T05:34:47Z",
+  "platforms": {
+    "linux": {
+      "arm64": {
+        "AppImage": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/linux/arm64/TeGo_5.32.1_aarch64.AppImage",
+        "deb": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/linux/arm64/TeGo_5.32.1_arm64.deb"
+      },
+      "x64": {
+        "AppImage": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/linux/x64/TeGo_5.32.1_amd64.AppImage",
+        "deb": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/linux/x64/TeGo_5.32.1_amd64.deb"
+      }
+    },
+    "macos": {
+      "arm64": {
+        "dmg": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/macos/arm64/TeGo_5.32.1_aarch64.dmg"
+      },
+      "x64": {
+        "dmg": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/macos/x64/TeGo_5.32.1_x64.dmg"
+      }
+    },
+    "windows": {
+      "x64": {
+        "exe": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/windows/x64/TeGo-5.32.1-windows-x64-setup.exe"
+      }
+    },
+    "kylin": {
+      "arm64": {
+        "flatpak": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/kylin/arm64/tego-ai-studio-5.32.1-arm64.flatpak",
+        "tar": "https://cdn.zhama.com.cn/releases/tego/desktop/v5.32.1/kylin/arm64/tego-ai-studio-5.32.1-arm64.tar"
+      }
+    }
+  },
+  "targetVersions": {
+    "linux/arm64": "v5.32.1",
+    "linux/x64": "v5.32.1",
+    "macos/arm64": "v5.32.1",
+    "macos/x64": "v5.32.1",
+    "windows/x64": "v5.32.1",
+    "kylin/arm64": "v5.32.1"
+  },
+  "targetDates": {
+    "linux/arm64": "2026-12-13T05:27:42Z",
+    "linux/x64": "2026-12-13T05:23:50Z",
+    "macos/arm64": "2026-12-13T05:08:53Z",
+    "macos/x64": "2026-12-13T05:31:07Z",
+    "windows/x64": "2026-12-13T05:24:12Z",
+    "kylin/arm64": "2026-12-13T05:34:47Z"
+  }
+}
