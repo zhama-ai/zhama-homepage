@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "brand": "qhtig",
+  "kind": "mobile",
+  "version": "v5.32.1",
+  "releaseDate": "2026-12-15T02:03:29Z",
+  "platforms": {
+    "android": {
+      "downloads": {
+        "apk": "https://cdn.zhama.com.cn/releases/qhtig/mobile/v5.32.1/android/qhtig-5.32.1-release.apk"
+      }
+    },
+    "ios": {
+      "downloads": {
+        "testflight": "https://testflight.apple.com/join/wBeMcrey"
+      }
+    }
+  },
+  "targetVersions": {
+    "android": "v5.32.1",
+    "ios": "v5.32.1"
+  },
+  "targetDates": {
+    "android": "2026-12-15T02:02:50Z",
+    "ios": "2026-12-15T02:03:29Z"
+  }
+}
