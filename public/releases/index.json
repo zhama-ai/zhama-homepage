@@ -1,8 +1,9 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-20T04:53:42.820Z",
-  "defaultVersion": "v5.34.0",
+  "updatedAt": "2026-12-21T08:58:37.747Z",
+  "defaultVersion": "v5.40.3",
   "versions": [
+    "v5.40.3",
     "v5.34.0",
     "v5.33.2",
     "v5.33.1",
@@ -2854,6 +2855,24 @@
     {
       "path": "/releases/manifests/v5.34.0/server/avatar/compose/arm64.json",
       "version": "v5.34.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.40.3/server/avatar/compose/amd64.json",
+      "version": "v5.40.3",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.40.3/server/avatar/compose/arm64.json",
+      "version": "v5.40.3",
       "type": "server",
       "product": "avatar",
       "package": "compose",
