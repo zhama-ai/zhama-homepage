@@ -1,10 +1,15 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-23T03:16:48.885Z",
-  "defaultVersion": "v5.41.1",
+  "updatedAt": "2026-12-26T01:30:53.006Z",
+  "defaultVersion": "v5.42.0",
   "versions": [
+    "v5.42.0",
+    "v5.41.6",
+    "v5.41.5",
     "v5.41.1",
     "v5.41.0",
+    "v5.40.6",
+    "v5.40.5",
     "v5.40.3",
     "v5.34.0",
     "v5.33.2",
@@ -2864,6 +2869,15 @@
       "size": 456
     },
     {
+      "path": "/releases/manifests/v5.40.3/clients/qhtig/desktop.json",
+      "version": "v5.40.3",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 1003
+    },
+    {
       "path": "/releases/manifests/v5.40.3/server/avatar/compose/amd64.json",
       "version": "v5.40.3",
       "type": "server",
@@ -2880,6 +2894,24 @@
       "package": "compose",
       "arch": "arm64",
       "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.40.5/clients/qhtig/desktop.json",
+      "version": "v5.40.5",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 1003
+    },
+    {
+      "path": "/releases/manifests/v5.40.6/clients/qhtig/desktop.json",
+      "version": "v5.40.6",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 1003
     },
     {
       "path": "/releases/manifests/v5.41.0/clients/tego/desktop.json",
@@ -2938,6 +2970,96 @@
     {
       "path": "/releases/manifests/v5.41.1/server/avatar/compose/arm64.json",
       "version": "v5.41.1",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.41.5/server/avatar/compose/amd64.json",
+      "version": "v5.41.5",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.41.5/server/avatar/compose/arm64.json",
+      "version": "v5.41.5",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.41.6/clients/qhtig/desktop.json",
+      "version": "v5.41.6",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 2096
+    },
+    {
+      "path": "/releases/manifests/v5.41.6/server/avatar/compose/amd64.json",
+      "version": "v5.41.6",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.41.6/server/avatar/compose/arm64.json",
+      "version": "v5.41.6",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.42.0/clients/tego/desktop.json",
+      "version": "v5.42.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "desktop",
+      "arch": null,
+      "size": 1879
+    },
+    {
+      "path": "/releases/manifests/v5.42.0/clients/tego/mobile.json",
+      "version": "v5.42.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "mobile",
+      "arch": null,
+      "size": 593
+    },
+    {
+      "path": "/releases/manifests/v5.42.0/clients/tego/studio.json",
+      "version": "v5.42.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "studio",
+      "arch": null,
+      "size": 1818
+    },
+    {
+      "path": "/releases/manifests/v5.42.0/server/avatar/compose/amd64.json",
+      "version": "v5.42.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.42.0/server/avatar/compose/arm64.json",
+      "version": "v5.42.0",
       "type": "server",
       "product": "avatar",
       "package": "compose",
