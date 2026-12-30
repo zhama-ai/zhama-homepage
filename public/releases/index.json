@@ -1,8 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-26T01:30:53.006Z",
-  "defaultVersion": "v5.42.0",
+  "updatedAt": "2026-12-30T06:17:51.745Z",
+  "defaultVersion": "v5.44.0",
   "versions": [
+    "v5.44.0",
+    "v5.43.2",
+    "v5.43.0",
+    "v5.42.1",
     "v5.42.0",
     "v5.41.6",
     "v5.41.5",
@@ -3060,6 +3064,123 @@
     {
       "path": "/releases/manifests/v5.42.0/server/avatar/compose/arm64.json",
       "version": "v5.42.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.42.1/clients/qhtig/desktop.json",
+      "version": "v5.42.1",
+      "type": "client",
+      "brand": "qhtig",
+      "product": "desktop",
+      "arch": null,
+      "size": 1294
+    },
+    {
+      "path": "/releases/manifests/v5.43.0/clients/tego/desktop.json",
+      "version": "v5.43.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "desktop",
+      "arch": null,
+      "size": 1879
+    },
+    {
+      "path": "/releases/manifests/v5.43.0/clients/tego/mobile.json",
+      "version": "v5.43.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "mobile",
+      "arch": null,
+      "size": 593
+    },
+    {
+      "path": "/releases/manifests/v5.43.0/clients/tego/studio.json",
+      "version": "v5.43.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "studio",
+      "arch": null,
+      "size": 1818
+    },
+    {
+      "path": "/releases/manifests/v5.43.0/server/avatar/compose/amd64.json",
+      "version": "v5.43.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.43.0/server/avatar/compose/arm64.json",
+      "version": "v5.43.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.43.2/server/avatar/compose/amd64.json",
+      "version": "v5.43.2",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.43.2/server/avatar/compose/arm64.json",
+      "version": "v5.43.2",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "arm64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.44.0/clients/tego/desktop.json",
+      "version": "v5.44.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "desktop",
+      "arch": null,
+      "size": 1879
+    },
+    {
+      "path": "/releases/manifests/v5.44.0/clients/tego/mobile.json",
+      "version": "v5.44.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "mobile",
+      "arch": null,
+      "size": 593
+    },
+    {
+      "path": "/releases/manifests/v5.44.0/clients/tego/studio.json",
+      "version": "v5.44.0",
+      "type": "client",
+      "brand": "tego",
+      "product": "studio",
+      "arch": null,
+      "size": 1818
+    },
+    {
+      "path": "/releases/manifests/v5.44.0/server/avatar/compose/amd64.json",
+      "version": "v5.44.0",
+      "type": "server",
+      "product": "avatar",
+      "package": "compose",
+      "arch": "amd64",
+      "size": 456
+    },
+    {
+      "path": "/releases/manifests/v5.44.0/server/avatar/compose/arm64.json",
+      "version": "v5.44.0",
       "type": "server",
       "product": "avatar",
       "package": "compose",
